@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PharmaAssist AI - Chat</title>
+  <link rel="stylesheet" href="/static/chat.css">
+</head>
+<body>
+
+  <div class="page-card">
+
+    <!-- TOP MENU -->
+    <header class="navbar">
+      <a href="/" class="logo">
+        <span class="logo-icon">+</span>
+        <span class="logo-text">PharmaAssist</span>
+      </a>
+      <a href="/" class="btn-back">&larr; Back to Home</a>
+    </header>
+
+    <!-- CHAT AREA -->
+    <section class="chat-section">
+      <h2>Ask PharmaAssist</h2>
+      <p class="chat-sub">Ask about common medicines and health topics.</p>
+
+      <div class="chat-box">
+        <div class="chat-messages" id="messages">
+          <div class="message bot">Hi! Ask me about common medicines and health topics.</div>
+        </div>
+
+        <div class="chat-input">
+          <input type="text" id="user-input" placeholder="Type your question...">
+          <button id="send-btn">Send</button>
+        </div>
+      </div>
+
+      <p class="disclaimer">This is general information, not medical advice.</p>
+    </section>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

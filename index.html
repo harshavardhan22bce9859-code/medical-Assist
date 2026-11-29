@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PharmaAssist - ask about your medicine</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="/" class="logo">PharmaAssist</a>
+
+      <nav class="menu">
+        <a href="#features">How it works</a>
+        <a href="#medicines">Medicines</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="/chat" class="btn">Ask a question</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <h1>Ask about your medicine before you take it.</h1>
+        <p class="lead">
+          PharmaAssist answers common questions about everyday medicines in
+          plain English. It gives general information only and never replaces
+          your pharmacist or doctor.
+        </p>
+        <div class="hero-actions">
+          <a href="/chat" class="btn">Ask a question</a>
+          <a href="#medicines" class="link">See what it covers</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img class="photo" src="/static/doctor.jpg" alt="A doctor on a call, wearing a headset">
+        <div class="chat-sample">
+          <p class="bubble you">paracetamol</p>
+          <p class="bubble bot">Paracetamol is a common medicine used to reduce fever and relieve mild pain. Always follow the label or your doctor's advice for how much to take.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="block wrap" id="features">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Type your question</h3>
+          <p>Ask about a medicine or a common symptom, like fever or cough.</p>
+        </li>
+        <li>
+          <h3>Read the answer</h3>
+          <p>You get a short reply in plain language, with the usual safety advice.</p>
+        </li>
+        <li>
+          <h3>Check with a professional</h3>
+          <p>For doses, allergies or anything serious, ask your pharmacist or doctor.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- MEDICINES -->
+    <section class="block wrap" id="medicines">
+      <h2>What you can ask about</h2>
+      <ul class="med-list">
+        <li>
+          <span class="med-name">Paracetamol</span>
+          <span class="med-use">Fever and mild pain</span>
+        </li>
+        <li>
+          <span class="med-name">Ibuprofen</span>
+          <span class="med-use">Pain, fever and inflammation</span>
+        </li>
+        <li>
+          <span class="med-name">Antibiotics</span>
+          <span class="med-use">Bacterial infections, only when prescribed</span>
+        </li>
+        <li>
+          <span class="med-name">Everyday symptoms</span>
+          <span class="med-use">Headache, cold, cough and fever</span>
+        </li>
+        <li>
+          <span class="med-name">Using medicines safely</span>
+          <span class="med-use">Missed doses, side effects, storage and expiry</span>
+        </li>
+      </ul>
+      <a href="/chat" class="link">Ask about one of these</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="block wrap about" id="about">
+      <h2>About this project</h2>
+      <div class="about-text">
+        <p>
+          PharmaAssist is a small chatbot built with Flask, HTML, CSS and
+          JavaScript. It looks for keywords in your question and replies
+          with a prepared answer.
+        </p>
+        <p>
+          That means it only knows the topics listed above, and spelling
+          mistakes can confuse it. It is general information, not medical advice.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="block wrap" id="contact">
+      <h2>Contact</h2>
+      <p>Questions or feedback? Write to <a href="mailto:you@example.com" class="link">you@example.com</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>PharmaAssist AI. General information only, not medical advice.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
